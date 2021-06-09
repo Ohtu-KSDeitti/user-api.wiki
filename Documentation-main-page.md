@@ -1,4 +1,4 @@
-Documentation of the Christian dating website
+Documentation of the Christian dating website :church: :two_hearts:
 * API Documentation
   * [User-API](https://github.com/Ohtu-KSDeitti/user-api)
   * [Gateway](https://github.com/Ohtu-KSDeitti/gateway)
