@@ -3,7 +3,7 @@ Documentation of the Christian dating website :church: :two_hearts:
   * [User-API](https://github.com/Ohtu-KSDeitti/user-api)
   * [Gateway](https://github.com/Ohtu-KSDeitti/gateway)
 * [Continuous integration pipeline](https://github.com/Ohtu-KSDeitti/user-api/wiki/Continuous-integration-pipeline)
-* Database
+* [Database](https://github.com/Ohtu-KSDeitti/user-api/wiki/Database)
 * [Definition of done](https://github.com/Ohtu-KSDeitti/frontend_ksd/blob/main/documentation/definition_of_done.md)
 * [Front end](https://github.com/Ohtu-KSDeitti/frontend_ksd)
 * [Security](https://github.com/Ohtu-KSDeitti/frontend_ksd/blob/main/documentation/security.md)
