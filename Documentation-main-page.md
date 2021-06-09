@@ -1,7 +1,6 @@
 Documentation of the Christian dating website
-
-*  API Documentation
-  * [User-API](https://github.com/Ohtu-KSDeitti/user-api) 
+* API Documentation
+  * [User-API](https://github.com/Ohtu-KSDeitti/user-api)
   * [Gateway](https://github.com/Ohtu-KSDeitti/gateway)
 * Continuous integration pipeline
 * Database
