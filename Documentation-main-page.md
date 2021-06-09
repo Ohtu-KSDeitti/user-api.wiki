@@ -1,12 +1,14 @@
 Documentation of the Christian dating website
 
 *  API Documentation
-* Back end
+** [User-API](https://github.com/Ohtu-KSDeitti/user-api) 
+** [Gateway](https://github.com/Ohtu-KSDeitti/gateway)
 * Continuous integration pipeline
 * Database
-* Definition of done
-* Front end
-* Testing
+* [Definition of done](https://github.com/Ohtu-KSDeitti/frontend_ksd/blob/main/documentation/definition_of_done.md)
+* [Front end](https://github.com/Ohtu-KSDeitti/frontend_ksd)
+* [Security](https://github.com/Ohtu-KSDeitti/frontend_ksd/blob/main/documentation/security.md)
+* [Testing](https://github.com/Ohtu-KSDeitti/frontend_ksd/blob/main/documentation/testing.md)
 * User guide
 
 
