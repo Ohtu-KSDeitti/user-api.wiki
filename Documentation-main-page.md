@@ -1,4 +1,4 @@
-# Documentation of the Christian dating website
+Documentation of the Christian dating website
 
 *  API Documentation
 * Back end
