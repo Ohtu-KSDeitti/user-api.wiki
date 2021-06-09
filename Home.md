@@ -1,5 +1,5 @@
 Documentation of the Christian dating website :church: :two_hearts:
-The main page for the documentation is located in [Front end](https://github.com/Ohtu-KSDeitti/frontend_ksd/wiki)
+The main page for the documentation is located in [the Front end](https://github.com/Ohtu-KSDeitti/frontend_ksd/wiki)
 
 * [API Documentation](https://github.com/Ohtu-KSDeitti/frontend_ksd/wiki/API-Documentation)
   * [User-API](https://github.com/Ohtu-KSDeitti/user-api)
